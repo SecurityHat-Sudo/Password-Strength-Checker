@@ -20,7 +20,7 @@ def check_password_strength(password):
         remarks.append("Missing a number")
 
     #3
-    if re.search(r"[A-z]", password):
+    if re.search(r"[A-Z]", password):
         score += 1
     else:
         remarks.append("Missing an uppercase letter")
@@ -29,7 +29,7 @@ def check_password_strength(password):
     if re.search(r"[@$!%*?&]", password):
         score += 1
     else:
-        remarks.append("Missing a special charecter (@, $, !, etc.")
+        remarks.append("Missing a special character (@, $, !, etc.")
 
     return score, remarks
 
